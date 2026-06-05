@@ -1,0 +1,91 @@
+# =====================================================
+# levanon-lab-script-demos — .gitignore
+# Public companion repo. Sanitized demo scripts + notebooks + tiny data.
+# Pulled by mybinder.org from public URL — anything committed becomes internet-visible.
+# =====================================================
+
+# OS junk
+.DS_Store
+Thumbs.db
+ehthumbs.db
+desktop.ini
+
+# Editor / IDE
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+.history/
+*.bak
+*.orig
+*.tmp
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.python-version
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# R
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+*_cache/
+*_files/
+
+# Build artifacts
+_build/
+_site/
+.quarto/
+
+# Backups
+.git.backup_*/
+
+# Raw data — Binder env is tiny (1-2 GB RAM); demos MUST use small toy data only.
+# Block anything that smells like real lab data.
+*.bam
+*.bai
+*.sam
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*.fa.gz
+*.fasta.gz
+*.h5
+*.h5ad
+*.hdf5
+*.cmpileup
+*.rawPileup
+*.mtx.gz
+*.parquet
+
+# Archives
+*.tar
+*.tar.gz
+*.tgz
+*.zip
+*.7z
+*.bz2
+*.xz
+
+# Large media
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
